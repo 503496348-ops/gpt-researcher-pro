@@ -1,6 +1,6 @@
 # Deep Research ✨ NEW ✨
 
-With the latest "Deep Research" trend in the AI community, we're excited to implement our own Open source deep research capability! Introducing GPT Researcher's Deep Research - an advanced recursive research system that explores topics with unprecedented depth and breadth.
+With the latest "Deep Research" trend in the AI community, we're excited to implement our own Open source deep research capability! Introducing 裂变研究-Pro's Deep Research - an advanced recursive research system that explores topics with unprecedented depth and breadth.
 
 ## How It Works
 

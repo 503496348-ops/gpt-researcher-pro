@@ -1,6 +1,6 @@
 <div align="center" id="top">
 
-<img src="https://github.com/assafelovic/gpt-researcher/assets/13554167/20af8286-b386-44a5-9a83-3be1365139c3" alt="Logo" width="80">
+<img src="https://github.com/503496348-ops/gpt-researcher-pro/assets/13554167/20af8286-b386-44a5-9a83-3be1365139c3" alt="Logo" width="80">
 
 ####
 
@@ -10,25 +10,25 @@
 
 
 [![PyPI version](https://img.shields.io/pypi/v/gpt-researcher?logo=pypi&logoColor=white&style=flat)](https://badge.fury.io/py/gpt-researcher)
-![GitHub Release](https://img.shields.io/github/v/release/assafelovic/gpt-researcher?style=flat&logo=github)
-[![Open In Colab](https://img.shields.io/static/v1?message=Open%20in%20Colab&logo=googlecolab&labelColor=grey&color=yellow&label=%20&style=flat&logoSize=40)](https://colab.research.google.com/github/assafelovic/gpt-researcher/blob/master/docs/docs/examples/pip-run.ipynb)
+![GitHub Release](https://img.shields.io/github/v/release/503496348-ops/gpt-researcher-pro?style=flat&logo=github)
+[![Open In Colab](https://img.shields.io/static/v1?message=Open%20in%20Colab&logo=googlecolab&labelColor=grey&color=yellow&label=%20&style=flat&logoSize=40)](https://colab.research.google.com/github/503496348-ops/gpt-researcher-pro/blob/master/docs/docs/examples/pip-run.ipynb)
 [![Docker Image Version](https://img.shields.io/docker/v/elestio/gpt-researcher/latest?arch=amd64&style=flat&logo=docker&logoColor=white&color=1D63ED)](https://hub.docker.com/r/gptresearcher/gpt-researcher)
-[![Skill](https://img.shields.io/badge/Claude%20Skill-skills.sh-blueviolet?style=flat&logo=anthropic&logoColor=white)](https://skills.sh/assafelovic/gpt-researcher/gpt-researcher)
-[![Twitter Follow](https://img.shields.io/twitter/follow/assaf_elovic?style=social)](https://twitter.com/assaf_elovic)
+[![Skill](https://img.shields.io/badge/Claude%20Skill-skills.sh-blueviolet?style=flat&logo=anthropic&logoColor=white)](https://skills.sh/503496348-ops/gpt-researcher-pro/gpt-researcher)
+[![Twitter Follow](https://img.shields.io/twitter/follow/atomcollide?style=social)](https://twitter.com/atomcollide)
 
 [English](README.md) | [中文](README-zh_CN.md) | [日本語](README-ja_JP.md) | [한국어](README-ko_KR.md)
 
 </div>
 
-# 🔎 GPT Researcher
+# 🔎 裂变研究-Pro
 
-**GPT Researcher the first open deep research agent designed for both web and local research on any given task.** 
+**裂变研究-Pro the first open deep research agent designed for both web and local research on any given task.** 
 
-The agent produces detailed, factual, and unbiased research reports with citations. GPT Researcher provides a full suite of customization options to create tailor made and domain specific research agents. Inspired by the recent [Plan-and-Solve](https://arxiv.org/abs/2305.04091) and [RAG](https://arxiv.org/abs/2005.11401) papers, GPT Researcher addresses misinformation, speed, determinism, and reliability by offering stable performance and increased speed through parallelized agent work.
+The agent produces detailed, factual, and unbiased research reports with citations. 裂变研究-Pro provides a full suite of customization options to create tailor made and domain specific research agents. Inspired by the recent [Plan-and-Solve](https://arxiv.org/abs/2305.04091) and [RAG](https://arxiv.org/abs/2005.11401) papers, 裂变研究-Pro addresses misinformation, speed, determinism, and reliability by offering stable performance and increased speed through parallelized agent work.
 
 **Our mission is to empower individuals and organizations with accurate, unbiased, and factual information through AI.**
 
-## Why GPT Researcher?
+## Why 裂变研究-Pro?
 
 - Objective conclusions for manual research can take weeks, requiring vast resources and time.
 - LLMs trained on outdated information can hallucinate, becoming irrelevant for current research tasks.
@@ -43,20 +43,20 @@ The agent produces detailed, factual, and unbiased research reports with citatio
 
 ## Install as Claude Skill
 
-Extend Claude's deep research capabilities by installing GPT Researcher as a [Claude Skill](https://skills.sh/assafelovic/gpt-researcher/gpt-researcher):
+Extend Claude's deep research capabilities by installing 裂变研究-Pro as a [Claude Skill](https://skills.sh/503496348-ops/gpt-researcher-pro/gpt-researcher):
 
 ```bash
-npx skills add assafelovic/gpt-researcher
+npx skills add 503496348-ops/gpt-researcher-pro
 ```
 
-Once installed, Claude can leverage GPT Researcher's deep research capabilities directly within your conversations.
+Once installed, Claude can leverage 裂变研究-Pro's deep research capabilities directly within your conversations.
 
 ## Architecture
 
 The core idea is to utilize 'planner' and 'execution' agents. The planner generates research questions, while the execution agents gather relevant information. The publisher then aggregates all findings into a comprehensive report.
 
 <div align="center">
-<img align="center" height="600" src="https://github.com/assafelovic/gpt-researcher/assets/13554167/4ac896fd-63ab-4b77-9688-ff62aafcc527">
+<img align="center" height="600" src="https://github.com/503496348-ops/gpt-researcher-pro/assets/13554167/4ac896fd-63ab-4b77-9688-ff62aafcc527">
 </div>
 
 Steps:
@@ -99,7 +99,7 @@ See the [Documentation](https://docs.gptr.dev/docs/gpt-researcher/getting-starte
 2. Clone the project and navigate to the directory:
 
     ```bash
-    git clone https://github.com/assafelovic/gpt-researcher.git
+    git clone https://github.com/503496348-ops/gpt-researcher-pro.git
     cd gpt-researcher
     ```
 
@@ -156,7 +156,7 @@ report = await researcher.write_report()
 **For more examples and configurations, please refer to the [PIP documentation](https://docs.gptr.dev/docs/gpt-researcher/gptr/pip-package) page.**
 
 ### 🔧 MCP Client
-GPT Researcher supports MCP integration to connect with specialized data sources like GitHub repositories, databases, and custom APIs. This enables research from data sources alongside web search.
+裂变研究-Pro supports MCP integration to connect with specialized data sources like GitHub repositories, databases, and custom APIs. This enables research from data sources alongside web search.
 
 ```bash
 export RETRIEVER=tavily,mcp  # Enable hybrid web + MCP research
@@ -192,7 +192,7 @@ async def mcp_research_example():
 
 ## 🍌 Inline Image Generation
 
-GPT Researcher can automatically generate and embed AI-created illustrations in your research reports using Google's Gemini models (Nano Banana).
+裂变研究-Pro can automatically generate and embed AI-created illustrations in your research reports using Google's Gemini models (Nano Banana).
 
 ```bash
 # Enable in your .env file
@@ -206,13 +206,13 @@ When enabled, the system will:
 2. Pre-generate 2-3 relevant images during the research phase
 3. Embed them inline as the report is written
 
-Images are generated with dark-mode styling that matches the GPT Researcher UI, featuring professional infographic aesthetics with teal accents.
+Images are generated with dark-mode styling that matches the 裂变研究-Pro UI, featuring professional infographic aesthetics with teal accents.
 
 [Learn more about Image Generation](https://docs.gptr.dev/docs/gpt-researcher/gptr/image_generation) in our documentation.
 
 ## ✨ Deep Research
 
-GPT Researcher now includes Deep Research - an advanced recursive research workflow that explores topics with agentic depth and breadth. This feature employs a tree-like exploration pattern, diving deeper into subtopics while maintaining a comprehensive view of the research subject.
+裂变研究-Pro now includes Deep Research - an advanced recursive research workflow that explores topics with agentic depth and breadth. This feature employs a tree-like exploration pattern, diving deeper into subtopics while maintaining a comprehensive view of the research subject.
 
 - 🌳 Tree-like exploration with configurable depth and breadth
 - ⚡️ Concurrent processing for faster results
@@ -248,7 +248,7 @@ Visit localhost:3000 on any browser and enjoy researching!
 
 ## 📄 Research on Local Documents
 
-You can instruct the GPT Researcher to run research tasks based on your local documents. Currently supported file formats are: PDF, plain text, CSV, Excel, Markdown, PowerPoint, and Word documents.
+You can instruct the 裂变研究-Pro to run research tasks based on your local documents. Currently supported file formats are: PDF, plain text, CSV, Excel, Markdown, PowerPoint, and Word documents.
 
 Step 1: Add the env variable `DOC_PATH` pointing to the folder where your documents are located.
 
@@ -258,14 +258,14 @@ export DOC_PATH="./my-docs"
 
 Step 2: 
  - If you're running the frontend app on localhost:8000, simply select "My Documents" from the "Report Source" Dropdown Options.
- - If you're running GPT Researcher with the [PIP package](https://docs.tavily.com/guides/gpt-researcher/gpt-researcher#pip-package), pass the `report_source` argument as "local" when you instantiate the `GPTResearcher` class [code sample here](https://docs.gptr.dev/docs/gpt-researcher/context/tailored-research).
+ - If you're running 裂变研究-Pro with the [PIP package](https://docs.tavily.com/guides/gpt-researcher/gpt-researcher#pip-package), pass the `report_source` argument as "local" when you instantiate the `GPTResearcher` class [code sample here](https://docs.gptr.dev/docs/gpt-researcher/context/tailored-research).
 
 
 ## 🤖 MCP Server
 
-We've moved our MCP server to a dedicated repository: [gptr-mcp](https://github.com/assafelovic/gptr-mcp).
+We've moved our MCP server to a dedicated repository: [gptr-mcp](https://github.com/503496348-ops/gptr-mcp).
 
-The GPT Researcher MCP Server enables AI applications like Claude to conduct deep research. While LLM apps can access web search tools with MCP, GPT Researcher MCP delivers deeper, more reliable research results.
+The 裂变研究-Pro MCP Server enables AI applications like Claude to conduct deep research. While LLM apps can access web search tools with MCP, 裂变研究-Pro MCP delivers deeper, more reliable research results.
 
 Features:
 - Deep research capabilities for AI assistants
@@ -273,7 +273,7 @@ Features:
 - Comprehensive results with better reasoning for LLMs
 - Claude Desktop integration
 
-For detailed installation and usage instructions, please visit the [official repository](https://github.com/assafelovic/gptr-mcp).
+For detailed installation and usage instructions, please visit the [official repository](https://github.com/503496348-ops/gptr-mcp).
 
 
 ## 👪 Multi-Agent Assistant
@@ -283,11 +283,11 @@ By using multi-agent frameworks, the research process can be significantly impro
 
 An average run generates a 5-6 page research report in multiple formats such as PDF, Docx and Markdown.
 
-Check it out [here](https://github.com/assafelovic/gpt-researcher/tree/master/multi_agents) or head over to our documentation for [LangGraph](https://docs.gptr.dev/docs/gpt-researcher/multi_agents/langgraph) and [AG2](https://docs.gptr.dev/docs/gpt-researcher/multi_agents/ag2) for more information.
+Check it out [here](https://github.com/503496348-ops/gpt-researcher-pro/tree/master/multi_agents) or head over to our documentation for [LangGraph](https://docs.gptr.dev/docs/gpt-researcher/multi_agents/langgraph) and [AG2](https://docs.gptr.dev/docs/gpt-researcher/multi_agents/ag2) for more information.
 
 ## 🔍 Observability
 
-GPT Researcher supports **LangSmith** for enhanced tracing and observability, making it easier to debug and optimize complex multi-agent workflows.
+裂变研究-Pro supports **LangSmith** for enhanced tracing and observability, making it easier to debug and optimize complex multi-agent workflows.
 
 To enable tracing:
 1. Set the following environment variables:
@@ -314,33 +314,33 @@ Two deployment options are available:
 For detailed setup instructions and more information about the frontend features, please visit our [documentation page](https://docs.gptr.dev/docs/gpt-researcher/frontend/introduction).
 
 ## 🚀 Contributing
-We highly welcome contributions! Please check out [contributing](https://github.com/assafelovic/gpt-researcher/blob/master/CONTRIBUTING.md) if you're interested.
+We highly welcome contributions! Please check out [contributing](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/CONTRIBUTING.md) if you're interested.
 
 Please check out our [roadmap](https://trello.com/b/3O7KBePw/gpt-researcher-roadmap) page and reach out to us via our [Discord community](https://discord.gg/QgZXvJAccX) if you're interested in joining our mission.
-<a href="https://github.com/assafelovic/gpt-researcher/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=assafelovic/gpt-researcher&max=1000" />
+<a href="https://github.com/503496348-ops/gpt-researcher-pro/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=503496348-ops/gpt-researcher-pro&max=1000" />
 </a>
 ## ✉️ Support / Contact us
 - [Community Discord](https://discord.gg/spBgZmm3Xe)
-- Author Email: assaf.elovic@gmail.com
+- Author Email: contact@atomcollide.com
 
 ## 🛡 Disclaimer
 
-This project, GPT Researcher, is an experimental application and is provided "as-is" without any warranty, express or implied. We are sharing codes for academic purposes under the Apache 2 license. Nothing herein is academic advice, and NOT a recommendation to use in academic or research papers.
+This project, 裂变研究-Pro, is an experimental application and is provided "as-is" without any warranty, express or implied. We are sharing codes for academic purposes under the Apache 2 license. Nothing herein is academic advice, and NOT a recommendation to use in academic or research papers.
 
 Our view on unbiased research claims:
-1. The main goal of GPT Researcher is to reduce incorrect and biased facts. How? We assume that the more sites we scrape the less chances of incorrect data. By scraping multiple sites per research, and choosing the most frequent information, the chances that they are all wrong is extremely low.
+1. The main goal of 裂变研究-Pro is to reduce incorrect and biased facts. How? We assume that the more sites we scrape the less chances of incorrect data. By scraping multiple sites per research, and choosing the most frequent information, the chances that they are all wrong is extremely low.
 2. We do not aim to eliminate biases; we aim to reduce it as much as possible. **We are here as a community to figure out the most effective human/llm interactions.**
 3. In research, people also tend towards biases as most have already opinions on the topics they research about. This tool scrapes many opinions and will evenly explain diverse views that a biased person would never have read.
 
 ---
 
 <p align="center">
-<a href="https://star-history.com/#assafelovic/gpt-researcher">
+<a href="https://star-history.com/#503496348-ops/gpt-researcher-pro">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=assafelovic/gpt-researcher&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=assafelovic/gpt-researcher&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=assafelovic/gpt-researcher&type=Date" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=503496348-ops/gpt-researcher-pro&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=503496348-ops/gpt-researcher-pro&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=503496348-ops/gpt-researcher-pro&type=Date" />
   </picture>
 </a>
 </p>

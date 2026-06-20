@@ -1,4 +1,4 @@
-"""Enumeration types for GPT Researcher configuration."""
+"""Enumeration types for 裂变研究-Pro configuration."""
 
 from enum import Enum
 
@@ -7,7 +7,7 @@ class ReportType(Enum):
     """Enumeration of available report types for research output.
 
     Defines the different types of reports that can be generated
-    by the GPT Researcher agent.
+    by the 裂变研究-Pro agent.
 
     Attributes:
         ResearchReport: Standard research report with comprehensive analysis.

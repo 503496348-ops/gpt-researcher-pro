@@ -1,9 +1,9 @@
 <div align="center">
 <!--<h1 style="display: flex; align-items: center; gap: 10px;">
-  <img src="https://github.com/assafelovic/gpt-researcher/assets/13554167/a45bac7c-092c-42e5-8eb6-69acbf20dde5" alt="Logo" width="25">
-  GPT Researcher
+  <img src="https://github.com/503496348-ops/gpt-researcher-pro/assets/13554167/a45bac7c-092c-42e5-8eb6-69acbf20dde5" alt="Logo" width="25">
+  裂变研究-Pro
 </h1>-->
-<img src="https://github.com/assafelovic/gpt-researcher/assets/13554167/20af8286-b386-44a5-9a83-3be1365139c3" alt="Logo" width="80">
+<img src="https://github.com/503496348-ops/gpt-researcher-pro/assets/13554167/20af8286-b386-44a5-9a83-3be1365139c3" alt="Logo" width="80">
 
 
 ####
@@ -13,10 +13,10 @@
 [![Discord Follow](https://img.shields.io/discord/1127851779011391548?style=for-the-badge&logo=discord&label=Chat%20on%20Discord)](https://discord.gg/QgZXvJAccX)
 
 [![PyPI version](https://img.shields.io/pypi/v/gpt-researcher?logo=pypi&logoColor=white&style=flat)](https://badge.fury.io/py/gpt-researcher)
-![GitHub Release](https://img.shields.io/github/v/release/assafelovic/gpt-researcher?style=flat&logo=github)
-[![Open In Colab](https://img.shields.io/static/v1?message=Open%20in%20Colab&logo=googlecolab&labelColor=grey&color=yellow&label=%20&style=flat&logoSize=40)](https://colab.research.google.com/github/assafelovic/gpt-researcher/blob/master/docs/docs/examples/pip-run.ipynb)
+![GitHub Release](https://img.shields.io/github/v/release/503496348-ops/gpt-researcher-pro?style=flat&logo=github)
+[![Open In Colab](https://img.shields.io/static/v1?message=Open%20in%20Colab&logo=googlecolab&labelColor=grey&color=yellow&label=%20&style=flat&logoSize=40)](https://colab.research.google.com/github/503496348-ops/gpt-researcher-pro/blob/master/docs/docs/examples/pip-run.ipynb)
 [![Docker Image Version](https://img.shields.io/docker/v/elestio/gpt-researcher/latest?arch=amd64&style=flat&logo=docker&logoColor=white&color=1D63ED)](https://hub.docker.com/r/gptresearcher/gpt-researcher)
-[![Twitter Follow](https://img.shields.io/twitter/follow/assaf_elovic?style=social)](https://twitter.com/assaf_elovic)
+[![Twitter Follow](https://img.shields.io/twitter/follow/atomcollide?style=social)](https://twitter.com/atomcollide)
 
 [English](README.md) |
 [中文](README-zh_CN.md) |
@@ -24,15 +24,15 @@
 [한국어](README-ko_KR.md)
 </div>
 
-# 🔎 GPT Researcher
+# 🔎 裂变研究-Pro
 
-**GPT Researcher は、さまざまなタスクに対する包括的なオンラインリサーチのために設計された自律エージェントです。**
+**裂变研究-Pro は、さまざまなタスクに対する包括的なオンラインリサーチのために設計された自律エージェントです。**
 
-このエージェントは、詳細で事実に基づいた偏りのない研究レポートを生成することができ、関連するリソース、アウトライン、およびレッスンに焦点を当てるためのカスタマイズオプションを提供します。最近の [Plan-and-Solve](https://arxiv.org/abs/2305.04091) および [RAG](https://arxiv.org/abs/2005.11401) 論文に触発され、GPT Researcher は速度、決定論、および信頼性の問題に対処し、同期操作ではなく並列化されたエージェント作業を通じてより安定したパフォーマンスと高速化を提供します。
+このエージェントは、詳細で事実に基づいた偏りのない研究レポートを生成することができ、関連するリソース、アウトライン、およびレッスンに焦点を当てるためのカスタマイズオプションを提供します。最近の [Plan-and-Solve](https://arxiv.org/abs/2305.04091) および [RAG](https://arxiv.org/abs/2005.11401) 論文に触発され、裂变研究-Pro は速度、決定論、および信頼性の問題に対処し、同期操作ではなく並列化されたエージェント作業を通じてより安定したパフォーマンスと高速化を提供します。
 
 **私たちの使命は、AIの力を活用して、個人や組織に正確で偏りのない事実に基づいた情報を提供することです。**
 
-## なぜGPT Researcherなのか？
+## なぜ裂变研究-Proなのか？
 
 - 手動の研究タスクで客観的な結論を形成するには時間がかかることがあり、適切なリソースと情報を見つけるのに数週間かかることもあります。
 - 現在のLLMは過去の情報に基づいて訓練されており、幻覚のリスクが高く、研究タスクにはほとんど役に立ちません。
@@ -57,7 +57,7 @@
 * 最後に、すべての要約されたソースをフィルタリングおよび集約し、最終的な研究レポートを生成します。
 
 ## デモ
-https://github.com/assafelovic/gpt-researcher/assets/13554167/a00c89a6-a295-4dd0-b58d-098a31c40fda
+https://github.com/503496348-ops/gpt-researcher-pro/assets/13554167/a00c89a6-a295-4dd0-b58d-098a31c40fda
 
 ## チュートリアル
  - [動作原理](https://docs.gptr.dev/blog/building-gpt-researcher)
@@ -89,7 +89,7 @@ https://github.com/assafelovic/gpt-researcher/assets/13554167/a00c89a6-a295-4dd0
 > **ステップ 1** - プロジェクトをダウンロードします
 
 ```bash
-$ git clone https://github.com/assafelovic/gpt-researcher.git
+$ git clone https://github.com/503496348-ops/gpt-researcher-pro.git
 $ cd gpt-researcher
 ```
 
@@ -135,7 +135,7 @@ Docker の使い方や機能とサービスの詳細については、[ドキュ
 
 ## 🔍 可観測性
 
-GPT Researcher は **LangSmith** をサポートしており、複雑なマルチエージェントワークフローのトレースと可観測性を向上させ、デバッグや最適化を容易にします。
+裂变研究-Pro は **LangSmith** をサポートしており、複雑なマルチエージェントワークフローのトレースと可観測性を向上させ、デバッグや最適化を容易にします。
 
 トレースを有効にするには：
 1. 以下の環境変数を設定します：
@@ -157,7 +157,7 @@ GPT Researcher は **LangSmith** をサポートしており、複雑なマル�
 
 ## 🛡 免責事項
 
-このプロジェクト「GPT Researcher」は実験的なアプリケーションであり、明示または黙示のいかなる保証もなく「現状のまま」提供されます。私たちは学術目的のためにMITライセンスの下でコードを共有しています。ここに記載されている内容は学術的なアドバイスではなく、学術論文や研究論文での使用を推奨するものではありません。
+このプロジェクト「裂变研究-Pro」は実験的なアプリケーションであり、明示または黙示のいかなる保証もなく「現状のまま」提供されます。私たちは学術目的のためにMITライセンスの下でコードを共有しています。ここに記載されている内容は学術的なアドバイスではなく、学術論文や研究論文での使用を推奨するものではありません。
 
 私たちの客観的な研究主張に対する見解：
 1. 私たちのスクレイピングシステムの主な目的は、不正確な事実を減らすことです。どうやって解決するのか？私たちがスクレイピングするサイトが多ければ多いほど、誤ったデータの可能性は低くなります。各研究で20の情報を収集し、それらがすべて間違っている可能性は非常に低いです。
@@ -169,11 +169,11 @@ GPT Researcher は **LangSmith** をサポートしており、複雑なマル�
 ---
 
 <p align="center">
-<a href="https://star-history.com/#assafelovic/gpt-researcher">
+<a href="https://star-history.com/#503496348-ops/gpt-researcher-pro">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=assafelovic/gpt-researcher&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=assafelovic/gpt-researcher&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=assafelovic/gpt-researcher&type=Date" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=503496348-ops/gpt-researcher-pro&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=503496348-ops/gpt-researcher-pro&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=503496348-ops/gpt-researcher-pro&type=Date" />
   </picture>
 </a>
 </p>

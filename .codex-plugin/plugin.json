@@ -3,22 +3,22 @@
   "version": "0.1.0",
   "description": "Autonomous deep research from Codex via MCP",
   "author": {
-    "name": "assafelovic",
-    "url": "https://github.com/assafelovic/gpt-researcher"
+    "name": "AtomCollide-智械工坊",
+    "url": "https://github.com/503496348-ops/gpt-researcher-pro"
   },
-  "homepage": "https://github.com/assafelovic/gpt-researcher",
-  "repository": "https://github.com/assafelovic/gpt-researcher",
+  "homepage": "https://github.com/503496348-ops/gpt-researcher-pro",
+  "repository": "https://github.com/503496348-ops/gpt-researcher-pro",
   "keywords": [
     "mcp",
     "codex"
   ],
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "GPT Researcher",
+    "displayName": "裂变研究-Pro",
     "shortDescription": "Autonomous deep research from Codex via MCP",
     "longDescription": "An autonomous agent that conducts deep research on any data using any LLM providers.",
     "category": "Research",
-    "websiteURL": "https://github.com/assafelovic/gpt-researcher"
+    "websiteURL": "https://github.com/503496348-ops/gpt-researcher-pro"
   },
   "skills": "./skills/"
 }

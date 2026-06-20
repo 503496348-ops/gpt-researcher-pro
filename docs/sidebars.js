@@ -28,7 +28,7 @@
     },
     {
       type: 'category',
-      label: 'GPT Researcher',
+      label: '裂变研究-Pro',
       collapsible: true,
       collapsed: true,
       items: [

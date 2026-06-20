@@ -1,4 +1,4 @@
-"""Web scraper module for GPT Researcher.
+"""Web scraper module for 裂变研究-Pro.
 
 This module provides the Scraper class that extracts content from URLs
 using various scraping backends (BeautifulSoup, PyMuPDF, Browser, etc.).

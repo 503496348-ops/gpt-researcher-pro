@@ -1,6 +1,6 @@
 # npm package
 
-The [gpt-researcher npm package](https://www.npmjs.com/package/gpt-researcher) is a WebSocket client for interacting with GPT Researcher.
+The [gpt-researcher npm package](https://www.npmjs.com/package/gpt-researcher) is a WebSocket client for interacting with 裂变研究-Pro.
 
 ## Installation
 

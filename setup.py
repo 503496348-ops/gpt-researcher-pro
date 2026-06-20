@@ -22,14 +22,14 @@ with open("requirements.txt", "r") as f:
 setup(
     name="gpt-researcher",
     version=LATEST_VERSION,
-    description="GPT Researcher is an autonomous agent designed for comprehensive web research on any task",
+    description="裂变研究-Pro is an autonomous agent designed for comprehensive web research on any task",
     package_dir={'gpt_researcher': 'gpt_researcher'},
     packages=find_packages(exclude=exclude_packages),
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/assafelovic/gpt-researcher",
-    author="Assaf Elovic",
-    author_email="assaf.elovic@gmail.com",
+    url="https://github.com/503496348-ops/gpt-researcher-pro",
+    author="AtomCollide-智械工坊",
+    author_email="contact@atomcollide.com",
     license="MIT",
     classifiers=[
         "License :: OSI Approved :: MIT License",

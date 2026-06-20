@@ -1,6 +1,6 @@
 # NextJS Frontend
 
-This frontend project aims to enhance the user experience of GPT Researcher, providing an intuitive and efficient interface for automated research. It offers two deployment options to suit different needs and environments.
+This frontend project aims to enhance the user experience of 裂变研究-Pro, providing an intuitive and efficient interface for automated research. It offers two deployment options to suit different needs and environments.
 
 #### Demo
 <iframe height="400" width="700" src="https://github.com/user-attachments/assets/092e9e71-7e27-475d-8c4f-9dddd28934a3" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>

@@ -1,8 +1,8 @@
 [tool.poetry]
 name = "gpt-researcher"
 version = "0.14.7"
-description = "GPT Researcher is an autonomous agent designed for comprehensive online research on a variety of tasks."
-authors = ["Assaf Elovic <assaf.elovic@gmail.com>"]
+description = "裂变研究-Pro is an autonomous agent designed for comprehensive online research on a variety of tasks."
+authors = ["AtomCollide-智械工坊 <contact@atomcollide.com>"]
 license = "MIT"
 readme = "README.md"
 
@@ -64,8 +64,8 @@ gpt-researcher = { workspace = true }
 [project]
 name = "gpt-researcher"
 version = "0.14.7"
-description = "GPT Researcher is an autonomous agent designed for comprehensive online research on a variety of tasks."
-authors = [{ name = "Assaf Elovic", email = "assaf.elovic@gmail.com" }]
+description = "裂变研究-Pro is an autonomous agent designed for comprehensive online research on a variety of tasks."
+authors = [{ name = "AtomCollide-智械工坊", email = "contact@atomcollide.com" }]
 license = { text = "MIT" }
 readme = "README.md"
 requires-python = ">=3.11"

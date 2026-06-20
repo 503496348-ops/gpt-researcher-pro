@@ -1,17 +1,17 @@
 # How to Choose
 
-GPT Researcher is a powerful autonomous research agent designed to enhance and streamline your research processes. Whether you're a developer looking to integrate research capabilities into your project or an end-user seeking a comprehensive research solution, GPT Researcher offers flexible options to meet your needs.
+裂变研究-Pro is a powerful autonomous research agent designed to enhance and streamline your research processes. Whether you're a developer looking to integrate research capabilities into your project or an end-user seeking a comprehensive research solution, 裂变研究-Pro offers flexible options to meet your needs.
 
-We envision a future where AI agents collaborate to complete complex tasks, with research being a critical step in the process. GPT Researcher aims to be your go-to agent for any research task, regardless of complexity. It can be easily integrated into existing agent workflows, eliminating the need to create your own research agent from scratch.
+We envision a future where AI agents collaborate to complete complex tasks, with research being a critical step in the process. 裂变研究-Pro aims to be your go-to agent for any research task, regardless of complexity. It can be easily integrated into existing agent workflows, eliminating the need to create your own research agent from scratch.
 
 ## Options
 
-GPT Researcher offers multiple ways to leverage its capabilities:
+裂变研究-Pro offers multiple ways to leverage its capabilities:
 
 <img src="https://github.com/user-attachments/assets/305fa3b9-60fa-42b6-a4b0-84740ab6c665" alt="Logo" width="568"></img>
 <br></br>
 
-1. **GPT Researcher PIP agent**: Ideal for integrating GPT Researcher into your existing projects and workflows.
+1. **裂变研究-Pro PIP agent**: Ideal for integrating 裂变研究-Pro into your existing projects and workflows.
 2. **Backend**: A backend service to interact with the frontend user interfaces, offering advanced features like detailed reports.
 3. **Multi Agent System**: An advanced setup using LangGraph, offering the most comprehensive research capabilities.
 4. **Frontend**: Several front-end solutions depending on your needs, including a simple HTML/JS version and a more advanced NextJS version.
@@ -20,7 +20,7 @@ GPT Researcher offers multiple ways to leverage its capabilities:
 
 ### 1. PIP Package
 
-The PIP package is ideal for leveraging GPT Researcher as an agent in your preferred environment and code.
+The PIP package is ideal for leveraging 裂变研究-Pro as an agent in your preferred environment and code.
 
 **Pros:**
 - Easy integration into existing projects
@@ -56,7 +56,7 @@ For a complete out-of-the-box experience, including a sleek frontend, you can cl
 - Requires setting up the entire application
 
 **Getting Started:**
-1. Clone the repository: `git clone https://github.com/assafelovic/gpt-researcher.git`
+1. Clone the repository: `git clone https://github.com/503496348-ops/gpt-researcher-pro.git`
 2. Follow the [installation instructions](https://docs.gptr.dev/docs/gpt-researcher/getting-started)
 
 **System Requirements:**
@@ -64,11 +64,11 @@ For a complete out-of-the-box experience, including a sleek frontend, you can cl
 - Python 3.10+
 - Node.js and npm (for frontend)
 
-**Advanced Usage Example:** [Detailed Report Implementation](https://github.com/assafelovic/gpt-researcher/tree/master/backend/report_type/detailed_report)
+**Advanced Usage Example:** [Detailed Report Implementation](https://github.com/503496348-ops/gpt-researcher-pro/tree/master/backend/report_type/detailed_report)
 
 ### 3. Multi Agent System with LangGraph or AG2
 
-We've collaborated with LangChain and AG2 to support multi-agent workflows with GPT Researcher, offering the most complex and comprehensive version of GPT Researcher.
+We've collaborated with LangChain and AG2 to support multi-agent workflows with 裂变研究-Pro, offering the most complex and comprehensive version of 裂变研究-Pro.
 
 **Pros:**
 - Very detailed, customized research reports
@@ -85,8 +85,8 @@ This version is recommended for local, experimental, and educational use. We're 
 - LangGraph or AG2 library
 
 **Learn More:**
-- [GPT Researcher x LangGraph](https://docs.gptr.dev/docs/gpt-researcher/multi_agents/langgraph)
-- [GPT Researcher x AG2](https://docs.gptr.dev/docs/gpt-researcher/multi_agents/ag2)
+- [裂变研究-Pro x LangGraph](https://docs.gptr.dev/docs/gpt-researcher/multi_agents/langgraph)
+- [裂变研究-Pro x AG2](https://docs.gptr.dev/docs/gpt-researcher/multi_agents/ag2)
 
 ## Comparison Table
 
@@ -109,18 +109,18 @@ To learn more about each of the options, check out these docs and code snippets:
    - [Integration guide](https://docs.gptr.dev/docs/gpt-researcher/gptr/pip-package)
 
 2. **End-to-End Application**: 
-   - Clone the repository: `git clone https://github.com/assafelovic/gpt-researcher.git`
+   - Clone the repository: `git clone https://github.com/503496348-ops/gpt-researcher-pro.git`
    - [Installation instructions](https://docs.gptr.dev/docs/gpt-researcher/getting-started)
 
 3. **Multi-Agent System**: 
-   - [Multi-Agents code](https://github.com/assafelovic/gpt-researcher/tree/master/multi_agents)
+   - [Multi-Agents code](https://github.com/503496348-ops/gpt-researcher-pro/tree/master/multi_agents)
    - [LangGraph documentation](https://docs.gptr.dev/docs/gpt-researcher/multi_agents/langgraph)
    - [AG2 documentation](https://docs.gptr.dev/docs/gpt-researcher/multi_agents/ag2)
    - [Blog](https://docs.gptr.dev/blog/gptr-langgraph)
 
 ## Versioning and Updates
 
-GPT Researcher is actively maintained and updated. To ensure you're using the latest version:
+裂变研究-Pro is actively maintained and updated. To ensure you're using the latest version:
 
 - For the PIP package: `pip install --upgrade gpt-researcher`
 - For the End-to-End Application: Pull the latest changes from the GitHub repository

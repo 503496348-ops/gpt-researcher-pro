@@ -1,4 +1,4 @@
-"""Context compression utilities for GPT Researcher.
+"""Context compression utilities for 裂变研究-Pro.
 
 This module provides classes for compressing and retrieving relevant
 context from documents using embeddings and similarity filtering.

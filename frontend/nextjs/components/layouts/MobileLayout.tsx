@@ -74,12 +74,12 @@ export default function MobileLayout({
             <a href="/" className="flex items-center">
               <img
                 src="/img/gptr-logo.png"
-                alt="GPT Researcher"
+                alt="裂变研究-Pro"
                 width={30}
                 height={30}
                 className="rounded-md mr-2"
               />
-              <span className="font-medium text-gray-200 text-sm">GPT Researcher</span>
+              <span className="font-medium text-gray-200 text-sm">裂变研究-Pro</span>
             </a>
           </div>
           
@@ -311,7 +311,7 @@ export default function MobileLayout({
               <polyline points="9 22 9 12 15 12 15 22" />
             </svg>
           </a>
-          <a href="https://github.com/assafelovic/gpt-researcher" target="_blank" className="text-gray-400 hover:text-gray-300 transition-colors">
+          <a href="https://github.com/503496348-ops/gpt-researcher-pro" target="_blank" className="text-gray-400 hover:text-gray-300 transition-colors">
             <img
               src="/img/github.svg"
               alt="GitHub"
@@ -340,7 +340,7 @@ export default function MobileLayout({
           </a>
         </div>
         <div className="text-xs text-gray-400">
-          © {new Date().getFullYear()} GPT Researcher. All rights reserved.
+          © {new Date().getFullYear()} 裂变研究-Pro. All rights reserved.
         </div>
       </footer>
       

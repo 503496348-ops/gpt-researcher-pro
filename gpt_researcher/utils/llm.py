@@ -1,4 +1,4 @@
-"""LLM utilities for GPT Researcher.
+"""LLM utilities for 裂变研究-Pro.
 
 This module provides utility functions for interacting with various
 LLM providers through a unified interface.

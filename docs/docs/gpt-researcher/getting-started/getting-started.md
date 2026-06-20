@@ -5,7 +5,7 @@
 > **Step 1** - Download the project and navigate to its directory
 
 ```bash
-$ git clone https://github.com/assafelovic/gpt-researcher.git
+$ git clone https://github.com/503496348-ops/gpt-researcher-pro.git
 $ cd gpt-researcher
 ```
 

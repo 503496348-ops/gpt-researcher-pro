@@ -6,7 +6,7 @@ import { createRequire } from 'module';
 const require = createRequire(import.meta.url);
 
 export default {
-  title: 'GPT Researcher',
+  title: '裂变研究-Pro',
   tagline: 'The leading autonomous AI research agent',
   url: 'https://docs.gptr.dev',
   baseUrl: '/',
@@ -14,14 +14,14 @@ export default {
   //deploymentBranch: 'master',
   onBrokenMarkdownLinks: 'warn',
   favicon: 'img/gptr-logo.png',
-  organizationName: 'assafelovic',
+  organizationName: 'AtomCollide-智械工坊',
   trailingSlash: false,
   projectName: 'gpt-researcher',
   themeConfig: {
     navbar: {
-      title: 'GPT Researcher',
+      title: '裂变研究-Pro',
       logo: {
-        alt: 'GPT Researcher',
+        alt: '裂变研究-Pro',
         src: 'img/gptr-logo.png',
       },
       items: [
@@ -40,12 +40,12 @@ export default {
           label: 'FAQ',
         },
         {
-            href: 'mailto:assaf.elovic@gmail.com',
+            href: 'mailto:contact@atomcollide.com',
             position: 'left',
             label: 'Contact',
         },
         {
-          href: 'https://github.com/assafelovic/gpt-researcher',
+          href: 'https://github.com/503496348-ops/gpt-researcher-pro',
           label: 'GitHub',
           position: 'right',
         },
@@ -63,7 +63,7 @@ export default {
             },
             {
               label: 'Twitter',
-              href: 'https://twitter.com/assaf_elovic',
+              href: 'https://twitter.com/atomcollide',
             },
             {
               label: 'LinkedIn',
@@ -80,12 +80,12 @@ export default {
             },
             {
               label: 'Contact',
-              href: 'mailto:assafelovic@gmail.com',
+              href: 'mailto:AtomCollide-智械工坊@gmail.com',
             },
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} GPT Researcher.`,
+      copyright: `Copyright © ${new Date().getFullYear()} 裂变研究-Pro.`,
     },
   },
   presets: [
@@ -95,7 +95,7 @@ export default {
         docs: {
           sidebarPath: require.resolve('./sidebars.js'),
           editUrl:
-            'https://github.com/assafelovic/gpt-researcher/tree/master/docs',
+            'https://github.com/503496348-ops/gpt-researcher-pro/tree/master/docs',
           remarkPlugins: [remarkMath],
           rehypePlugins: [rehypeKatex],
         },

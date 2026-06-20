@@ -1,4 +1,4 @@
-"""Browser manager skill for GPT Researcher.
+"""Browser manager skill for 裂变研究-Pro.
 
 This module provides the BrowserManager class that handles web scraping
 and content extraction from URLs.

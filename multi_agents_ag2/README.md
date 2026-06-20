@@ -1,6 +1,6 @@
-# AG2 x GPT Researcher
+# AG2 x 裂变研究-Pro
 [AG2](https://github.com/ag2ai/ag2) is a framework for building multi-agent applications with LLMs.
-This example uses AG2 to orchestrate the GPT Researcher multi-agent workflow.
+This example uses AG2 to orchestrate the 裂变研究-Pro multi-agent workflow.
 
 ## Use case
 This example mirrors the LangGraph flow with the same set of agents and stages, but uses AG2 as the orchestration layer.

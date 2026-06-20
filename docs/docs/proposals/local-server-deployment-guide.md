@@ -140,7 +140,7 @@ sudo apt-get install docker-compose-plugin
 #### 步骤 2：克隆项目
 
 ```bash
-git clone https://github.com/assafelovic/gpt-researcher.git
+git clone https://github.com/503496348-ops/gpt-researcher-pro.git
 cd gpt-researcher
 ```
 

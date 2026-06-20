@@ -25,7 +25,7 @@ A lightweight solution using FastAPI to serve static files.
 3. Access at `http://localhost:8000`
 
 #### Demo
-https://github.com/assafelovic/gpt-researcher/assets/13554167/dd6cf08f-b31e-40c6-9907-1915f52a7110
+https://github.com/503496348-ops/gpt-researcher-pro/assets/13554167/dd6cf08f-b31e-40c6-9907-1915f52a7110
 
 ## Option 2: NextJS Frontend
 

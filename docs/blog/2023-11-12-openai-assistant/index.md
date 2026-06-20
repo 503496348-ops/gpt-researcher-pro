@@ -11,7 +11,7 @@ The new Assistants API currently supports three types of tools: Code Interpreter
 
 This blog will demonstrate how to leverage the latest Assistants API with online information using the function calling tool.
 
-To skip the tutorial below, feel free to check out the full [Github Gist here](https://gist.github.com/assafelovic/579822cd42d52d80db1e1c1ff82ffffd).
+To skip the tutorial below, feel free to check out the full [Github Gist here](https://gist.github.com/AtomCollide-智械工坊/579822cd42d52d80db1e1c1ff82ffffd).
 
 At a high level, a typical integration of the Assistants API has the following steps:
 

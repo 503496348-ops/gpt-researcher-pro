@@ -5,12 +5,12 @@ import styles from './HomepageFeatures.module.css';
 
 const FeatureList = [
   {
-    title: 'GPT Researcher',
+    title: '裂变研究-Pro',
     Svg: require('../../static/img/gptr-logo.png').default,
     docLink: './docs/gpt-researcher/getting-started',
     description: (
       <>
-        GPT Researcher is an open source autonomous agent designed for comprehensive online research on a variety of tasks.
+        裂变研究-Pro is an open source autonomous agent designed for comprehensive online research on a variety of tasks.
       </>
     ),
   },
@@ -40,7 +40,7 @@ const FeatureList = [
     docLink: './docs/examples',
     description: (
       <>
-          Check out GPT Researcher in action across multiple frameworks and use cases such as hybrid research and long detailed reports.
+          Check out 裂变研究-Pro in action across multiple frameworks and use cases such as hybrid research and long detailed reports.
       </>
     ),
   },

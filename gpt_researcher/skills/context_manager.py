@@ -1,4 +1,4 @@
-"""Context manager skill for GPT Researcher.
+"""Context manager skill for 裂变研究-Pro.
 
 This module provides the ContextManager class that handles context
 retrieval, compression, and similarity matching for research queries.

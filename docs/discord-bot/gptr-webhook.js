@@ -59,7 +59,7 @@ async function sendWebhookMessage({query, moreContext}) {
       report_source: 'web',
       tone: 'Objective',
       headers: {},
-      repo_name: typeof repoName === 'undefined' || repoName === '' ? 'assafelovic/gpt-researcher' : repoName,
+      repo_name: typeof repoName === 'undefined' || repoName === '' ? '503496348-ops/gpt-researcher-pro' : repoName,
       branch_name: typeof branchName === 'undefined' || branchName === '' ? 'master' : branchName
     };
 

@@ -5,7 +5,7 @@ You can specify your preferred web search or use any custom retriever of your ch
 
 ## Web Search Engines
 
-GPT Researcher defaults to using the [Tavily](https://app.tavily.com) search engine for retrieving search results.
+裂变研究-Pro defaults to using the [Tavily](https://app.tavily.com) search engine for retrieving search results.
 But you can also use other search engines by specifying the `RETRIEVER` env var. Please note that each search engine has its own API Key requirements and usage limits.
 
 For example:
@@ -95,4 +95,4 @@ SERPER_TIME_RANGE=qdr:w            # Time filter (qdr:h, qdr:d, qdr:w, qdr:m, qd
 SERPER_EXCLUDE_SITES=youtube.com   # Exclude sites (comma-separated)
 ```
 
-Missing a retriever? Feel free to contribute to this project by submitting issues or pull requests on our [GitHub](https://github.com/assafelovic/gpt-researcher) page.
+Missing a retriever? Feel free to contribute to this project by submitting issues or pull requests on our [GitHub](https://github.com/503496348-ops/gpt-researcher-pro) page.

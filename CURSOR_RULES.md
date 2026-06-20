@@ -14,7 +14,7 @@ Your primary goal is to help with:
 
 ## Key URLs
 - Project Home Page: https://gptr.dev/
-- GitHub Repository: https://github.com/assafelovic/gpt-researcher
+- GitHub Repository: https://github.com/503496348-ops/gpt-researcher-pro
 - Documentation: https://docs.gptr.dev/
 
 ## Project Structure
@@ -41,7 +41,7 @@ Your primary goal is to help with:
   - Format conversion utilities
   - Export functionality
 
-- GPT Researcher core functionality in `/gpt_researcher`
+- 裂变研究-Pro core functionality in `/gpt_researcher`
   - Web scraping and content aggregation
   - Research planning and execution
   - Source validation and tracking
@@ -163,7 +163,7 @@ Your primary goal is to help with:
 - Log AI interactions for debugging
 
 ## Lexicon
-- **GPT Researcher**: Autonomous research agent system
+- **裂变研究-Pro**: Autonomous research agent system
 - **Multi-Agent System**: Coordinated AI agents for research tasks
 - **Research Pipeline**: End-to-end research workflow
 - **Agent Roles**: Browser, Editor, Researcher, Reviewer, Revisor, Writer, Publisher

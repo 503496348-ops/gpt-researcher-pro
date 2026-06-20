@@ -1,4 +1,4 @@
-"""Pydantic validation models for GPT Researcher."""
+"""Pydantic validation models for 裂变研究-Pro."""
 
 from typing import List
 

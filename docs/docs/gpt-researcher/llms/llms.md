@@ -1,7 +1,7 @@
 # Configure LLM
 
 As described in the [introduction](/docs/gpt-researcher/gptr/config), the default LLM and embedding is OpenAI due to its superior performance and speed. 
-With that said, GPT Researcher supports various open/closed source LLMs and embeddings, and you can easily switch between them by updating the `SMART_LLM`, `FAST_LLM` and `EMBEDDING` env variables. You might also need to include the provider API key and corresponding configuration params.
+With that said, 裂变研究-Pro supports various open/closed source LLMs and embeddings, and you can easily switch between them by updating the `SMART_LLM`, `FAST_LLM` and `EMBEDDING` env variables. You might also need to include the provider API key and corresponding configuration params.
 
 Current supported LLMs are `openai`, `anthropic`, `azure_openai`, `cohere`, `google_vertexai`, `google_genai`, `fireworks`, `ollama`, `together`, `mistralai`, `huggingface`, `groq`, `bedrock`, `litellm` and `minimax`.
 
@@ -9,7 +9,7 @@ Current supported embeddings are `openai`, `azure_openai`, `cohere`, `google_ver
 
 To learn more about support customization options see [here](/docs/gpt-researcher/gptr/config).
 
-**Please note**: GPT Researcher is optimized and heavily tested on GPT models. Some other models might run into context limit errors, and unexpected responses.
+**Please note**: 裂变研究-Pro is optimized and heavily tested on GPT models. Some other models might run into context limit errors, and unexpected responses.
 > **Token limits**: Modern long-output models (Claude 4.x, GPT-5)
 > require raising `SMART_TOKEN_LIMIT` and related variables above
 > their defaults to avoid truncated reports. See
@@ -81,7 +81,7 @@ Please then specify the model names/deployment names in your `.env` file.
 
 - Your endpoint can have any valid name.
 - A model's deployment name *must be the same* as the model name.
-- You need to deploy an *Embedding Model*: To ensure optimal performance, GPT Researcher requires the 'text-embedding-3-large' model. Please deploy this specific model to your Azure Endpoint.
+- You need to deploy an *Embedding Model*: To ensure optimal performance, 裂变研究-Pro requires the 'text-embedding-3-large' model. Please deploy this specific model to your Azure Endpoint.
 
 **Recommended**:
 
@@ -102,11 +102,11 @@ STRATEGIC_LLM=azure_openai:o1-preview
 EMBEDDING=azure_openai:text-embedding-3-large
 ```
 
-Add `langchain-azure-dynamic-sessions` to [requirements.txt](https://github.com/assafelovic/gpt-researcher/blob/master/requirements.txt) for Docker Support or `pip install` it
+Add `langchain-azure-dynamic-sessions` to [requirements.txt](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/requirements.txt) for Docker Support or `pip install` it
 
 ## Ollama
 
-GPT Researcher supports both Ollama LLMs and embeddings. You can choose each or both.
+裂变研究-Pro supports both Ollama LLMs and embeddings. You can choose each or both.
 To use [Ollama](http://www.ollama.com) you can set the following environment variables
 
 ```env
@@ -118,11 +118,11 @@ STRATEGIC_LLM=ollama:llama3
 EMBEDDING=ollama:nomic-embed-text
 ```
 
-Add `langchain-ollama` to [requirements.txt](https://github.com/assafelovic/gpt-researcher/blob/master/requirements.txt) for Docker Support or `pip install` it
+Add `langchain-ollama` to [requirements.txt](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/requirements.txt) for Docker Support or `pip install` it
 
 ### Granite with Ollama
 
-GPT Researcher has custom prompt formatting for the [Granite family of models](https://ollama.com/search?q=granite). To use
+裂变研究-Pro has custom prompt formatting for the [Granite family of models](https://ollama.com/search?q=granite). To use
 the right formatting, you can set the following environment variables:
 
 ```env
@@ -157,7 +157,7 @@ SMART_LLM=groq:Mixtral-8x7b-32768
 STRATEGIC_LLM=groq:Mixtral-8x7b-32768
 ```
 
-Add `langchain-groq` to [requirements.txt](https://github.com/assafelovic/gpt-researcher/blob/master/requirements.txt) for Docker Support or `pip install` it
+Add `langchain-groq` to [requirements.txt](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/requirements.txt) for Docker Support or `pip install` it
 
 __NOTE:__ As of the writing of this Doc (May 2024), the available Language Models from Groq are:
 
@@ -177,7 +177,7 @@ SMART_LLM=anthropic:claude-3-opus-20240229
 STRATEGIC_LLM=anthropic:claude-3-opus-20240229
 ```
 
-Add `langchain-anthropic` to [requirements.txt](https://github.com/assafelovic/gpt-researcher/blob/master/requirements.txt) for Docker Support or `pip install` it
+Add `langchain-anthropic` to [requirements.txt](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/requirements.txt) for Docker Support or `pip install` it
 
 Anthropic does not offer its own embedding model, therefore, you'll want to either default to the OpenAI embedding model, or find another.
 
@@ -195,7 +195,7 @@ STRATEGIC_LLM=mistralai:mistral-large-latest
 EMBEDDING=mistralai:mistral-embed
 ```
 
-Add `langchain-mistralai` to [requirements.txt](https://github.com/assafelovic/gpt-researcher/blob/master/requirements.txt) for Docker Support or `pip install` it
+Add `langchain-mistralai` to [requirements.txt](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/requirements.txt) for Docker Support or `pip install` it
 
 ## Together AI
 [Together AI](https://www.together.ai/) offers an API to query [50+ leading open-source models](https://docs.together.ai/docs/inference-models) in a couple lines of code.
@@ -209,7 +209,7 @@ STRATEGIC_LLM=together:meta-llama/Llama-3-70b-chat-hf
 EMBEDDING=mistralai:nomic-ai/nomic-embed-text-v1.5
 ```
 
-Add `langchain-together` to [requirements.txt](https://github.com/assafelovic/gpt-researcher/blob/master/requirements.txt) for Docker Support or `pip install` it
+Add `langchain-together` to [requirements.txt](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/requirements.txt) for Docker Support or `pip install` it
 
 ## NetMind
 [NetMind](https://netmind.ai/) provide a variety of [model API](https://www.netmind.ai/modelsLibrary) services—including LLM, image, text, audio, and video—that add limitless possibilities for scaling your application.
@@ -222,7 +222,7 @@ STRATEGIC_LLM=netmind:deepseek-ai/DeepSeek-V3-0324
 
 EMBEDDING=netmind:nvidia/NV-Embed-v2
 ```
-Add langchain-netmind to [requirements.txt](https://github.com/assafelovic/gpt-researcher/blob/master/requirements.txt) for Docker Support or pip install it
+Add langchain-netmind to [requirements.txt](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/requirements.txt) for Docker Support or pip install it
 
 ## HuggingFace
 
@@ -237,7 +237,7 @@ STRATEGIC_LLM=huggingface:HuggingFaceH4/zephyr-7b-beta
 EMBEDDING=huggingface:sentence-transformers/all-MiniLM-L6-v2
 ```
 
-Add `langchain-huggingface` to [requirements.txt](https://github.com/assafelovic/gpt-researcher/blob/master/requirements.txt) for Docker Support or `pip install` it
+Add `langchain-huggingface` to [requirements.txt](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/requirements.txt) for Docker Support or `pip install` it
 
 ## Google Gemini
 
@@ -251,7 +251,7 @@ STRATEGIC_LLM=google_genai:gemini-1.5-pro
 EMBEDDING=google_genai:models/text-embedding-004
 ```
 
-Add `langchain-google-genai` to [requirements.txt](https://github.com/assafelovic/gpt-researcher/blob/master/requirements.txt) for Docker Support or `pip install` it
+Add `langchain-google-genai` to [requirements.txt](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/requirements.txt) for Docker Support or `pip install` it
 
 ## Google VertexAI
 
@@ -263,7 +263,7 @@ STRATEGIC_LLM=google_vertexai:gemini-1.5-pro-001
 EMBEDDING=google_vertexai:text-embedding-004
 ```
 
-Add `langchain-google-vertexai` to [requirements.txt](https://github.com/assafelovic/gpt-researcher/blob/master/requirements.txt) for Docker Support or `pip install` it
+Add `langchain-google-vertexai` to [requirements.txt](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/requirements.txt) for Docker Support or `pip install` it
 
 ## Cohere
 
@@ -276,7 +276,7 @@ STRATEGIC_LLM=cohere:command-nightly
 EMBEDDING=cohere:embed-english-v3.0
 ```
 
-Add `langchain-cohere` to [requirements.txt](https://github.com/assafelovic/gpt-researcher/blob/master/requirements.txt) for Docker Support or `pip install` it
+Add `langchain-cohere` to [requirements.txt](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/requirements.txt) for Docker Support or `pip install` it
 
 ## Fireworks
 
@@ -290,7 +290,7 @@ STRATEGIC_LLM=fireworks:accounts/fireworks/models/mixtral-8x7b-instruct
 EMBEDDING=fireworks:nomic-ai/nomic-embed-text-v1.5
 ```
 
-Add `langchain-fireworks` to [requirements.txt](https://github.com/assafelovic/gpt-researcher/blob/master/requirements.txt) for Docker Support or `pip install` it
+Add `langchain-fireworks` to [requirements.txt](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/requirements.txt) for Docker Support or `pip install` it
 
 ## Bedrock
 
@@ -302,7 +302,7 @@ STRATEGIC_LLM=bedrock:anthropic.claude-3-sonnet-20240229-v1:0
 EMBEDDING=bedrock:amazon.titan-embed-text-v2:0
 ```
 
-Add `langchain_aws` to [requirements.txt](https://github.com/assafelovic/gpt-researcher/blob/master/requirements.txt) for Docker Support or `pip install` it
+Add `langchain_aws` to [requirements.txt](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/requirements.txt) for Docker Support or `pip install` it
 
 ## LiteLLM
 
@@ -312,7 +312,7 @@ SMART_LLM=litellm:perplexity/pplx-70b-chat
 STRATEGIC_LLM=litellm:perplexity/pplx-70b-chat
 ```
 
-Add `langchain_community` to [requirements.txt](https://github.com/assafelovic/gpt-researcher/blob/master/requirements.txt) for Docker Support or `pip install` it
+Add `langchain_community` to [requirements.txt](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/requirements.txt) for Docker Support or `pip install` it
 
 ## xAI
 
@@ -322,7 +322,7 @@ SMART_LLM=xai:grok-beta
 STRATEGIC_LLM=xai:grok-beta
 ```
 
-Add `langchain_xai` to [requirements.txt](https://github.com/assafelovic/gpt-researcher/blob/master/requirements.txt) for Docker Support or `pip install` it
+Add `langchain_xai` to [requirements.txt](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/requirements.txt) for Docker Support or `pip install` it
 
 ## DeepSeek
 ```env
@@ -343,7 +343,7 @@ export STRATEGIC_LLM=dashscope:qwen-plus-latest
 export EMBEDDING=dashscope:text-embedding-v3
 ```
 
-Add `dashscope` to [requirements.txt](https://github.com/assafelovic/gpt-researcher/blob/master/requirements.txt) for Docker Support or `pip install` it
+Add `dashscope` to [requirements.txt](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/requirements.txt) for Docker Support or `pip install` it
 
 ## Openrouter.ai
 
@@ -449,4 +449,4 @@ VOYAGE_API_KEY=[Your Key]
 EMBEDDING=voyageai:voyage-law-2
 ```
 
-Add `langchain-voyageai` to [requirements.txt](https://github.com/assafelovic/gpt-researcher/blob/master/requirements.txt) for Docker Support or `pip install` it
+Add `langchain-voyageai` to [requirements.txt](https://github.com/503496348-ops/gpt-researcher-pro/blob/master/requirements.txt) for Docker Support or `pip install` it

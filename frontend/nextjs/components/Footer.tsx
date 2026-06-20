@@ -28,7 +28,7 @@ const Footer: React.FC<FooterProps> = ({ chatBoxSettings, setChatBoxSettings }) 
       <div className="container flex flex-col sm:flex-row min-h-[60px] sm:min-h-[72px] mt-2 items-center justify-center sm:justify-between border-t border-gray-700/30 px-4 pb-3 pt-4 sm:py-5 lg:px-0 bg-transparent backdrop-blur-sm gap-3 sm:gap-0">
         <Modal setChatBoxSettings={setChatBoxSettings} chatBoxSettings={chatBoxSettings} />
         <div className="text-xs sm:text-sm text-gray-100 text-center sm:text-left order-2 sm:order-1">
-            © {new Date().getFullYear()} GPT Researcher. All rights reserved.
+            © {new Date().getFullYear()} 裂变研究-Pro. All rights reserved.
         </div>
         <div className="flex items-center gap-4 order-1 sm:order-2 mb-2 sm:mb-0">
           <Link href={"https://gptr.dev"} target="_blank" className="p-1">
@@ -46,7 +46,7 @@ const Footer: React.FC<FooterProps> = ({ chatBoxSettings, setChatBoxSettings }) 
                 <polyline points="9 22 9 12 15 12 15 22" />
               </svg>
           </Link>
-          <Link href={"https://github.com/assafelovic/gpt-researcher"} target="_blank" className="p-1">
+          <Link href={"https://github.com/503496348-ops/gpt-researcher-pro"} target="_blank" className="p-1">
             <img
               src={"/img/github.svg"}
               alt="github"
